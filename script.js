@@ -12,7 +12,7 @@ const resultado = document.getElementById('resultado');
 // Actualizar contador de caracteres
 mensaje.addEventListener('input', () => {
     const len = mensaje.value.length;
-    charCount.textContent = ${len}/30;
+    charCount.textContent = `${len}/30`;
     mostrarMatrizMensaje();
 });
 
@@ -145,7 +145,7 @@ btnEncriptar.addEventListener('click', () => {
     if (detMod < 0) detMod += 26;
     
     if (modInverso(detMod, 26) === null) {
-        resultado.textContent = ❌ Error: La matriz no es invertible (det mod 26 = ${detMod}). Prueba con otra matriz.;
+        resultado.textContent = `❌ Error: La matriz no es invertible (det mod 26 = ${detMod}). Prueba con otra matriz.`;
         resultado.className = 'resultado-box error';
         return;
     }
@@ -189,7 +189,7 @@ btnEncriptar.addEventListener('click', () => {
     }
     
     resultado.className = 'resultado-box success';
-    resultado.textContent = 🔒 ${resultado_final};
+    resultado.textContent = `🔒 ${resultado_final}`;
 });
 
 // Función de desencriptación
@@ -273,5 +273,16 @@ btnDesencriptar.addEventListener('click', () => {
     }
     
     resultado.className = 'resultado-box success';
-    resultado.textContent = 🔓 ${resultado_final};
+    resultado.textContent = `🔓 ${resultado_final}`;
 });
+```
+
+---
+
+## 📁 Estructura de archivos en Visual Studio Code:
+```
+tu-proyecto/
+│
+├── index.html
+├── style.css
+└── script.js
